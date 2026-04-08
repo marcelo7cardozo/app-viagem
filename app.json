@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Controle de Viagem",
+    "slug": "controle-viagem",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.seuapp.controleviagem",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Necessário para anexar comprovantes de gasto.",
+          "cameraPermission": "Necessário para tirar foto dos comprovantes."
+        }
+      ],
+      "expo-font"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "5aa26859-a11f-406c-8a3b-6aa972686e53"
+      }
+    }
+  }
+}
